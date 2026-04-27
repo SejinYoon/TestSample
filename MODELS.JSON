@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "modelname": "cinema review",
+      "classes": [
+        { "code": "p8aEz10h", "value": "positive" },
+        { "code": "Kju0803l", "value": "negative" }
+      ],
+      "url": "http://127.0.0.1:9010"
+    }
+  ]
+}
