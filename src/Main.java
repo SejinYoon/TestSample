@@ -21,9 +21,11 @@ public class Main {
                 config = gson.fromJson(reader, ModelConfig.class);
             }
             //Map으로 저장하고싶을떄
-//            Map<String, List<String>> models = gson.fromJson(modelsStr, new TypeToken<Map<String, List<String>>>() {}.getType());
+            // Map<String, List<String>> models = gson.fromJson(modelsStr, new TypeToken<Map<String, List<String>>>() {}.getType());
             //객체로 저장하고 싶을때
-//            ClientRequest req = gson.fromJson(req.getContent(), ClientRequest.class);
+            // ClientRequest req = gson.fromJson(req.getContent(), ClientRequest.class);
+            //List > 배열 : String[] numArr = numList.toArray(new int[0]);
+            //배열 > List : List<Integer> scoreList = new ArrayList<>(Arrays.asList(scores));
 
             // Jetty 9 HttpClient 설정
             HttpClient httpClient = new HttpClient();

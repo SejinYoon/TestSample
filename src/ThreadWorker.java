@@ -75,6 +75,9 @@ public class ThreadWorker implements Runnable {
     }
 
     private String convertToValue(ModelConfig.ModelInfo model, String code) {
+        //   *filter(c -> c.code.equals(code)): 전달받은 코드와 일치하는 설정을 찾습니다.
+        //   * map(c -> c.value): 찾은 설정에서 우리가 원하는 '값(텍스트)'만 꺼냅니다.
+        //   * orElse("unknown"): 만약 MODELS.JSON에 정의되지 않은 이상한 코드가 들어오면 "unknown"이라고 표시하여 에러를 방지합니다.
         return model.classes.stream()
                 .filter(c -> c.code.equals(code)).map(c -> c.value).findFirst().orElse("unknown");
     }
